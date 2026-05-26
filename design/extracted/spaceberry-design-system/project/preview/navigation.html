@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Navigation</title><link rel="stylesheet" href="_shared.css">
+<style>
+  body { background: var(--sb-base-100); }
+  .card { padding: 24px; gap: 14px; }
+  .nav-light, .nav-dark {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 22px; border-radius: 999px;
+  }
+  .nav-light { background: #fff; }
+  .nav-dark { background: var(--sb-base-900); }
+  .brand { display: flex; align-items: center; }
+  .brand img { height: 22px; display: block; }
+  .links { display: flex; gap: 24px; font-family: var(--font-ui); font-size: 14px; font-weight: 500; }
+  .links a { color: var(--sb-base-900); border-bottom: 0; }
+  .nav-dark .links a { color: rgba(255,255,255,0.85); }
+  .cta {
+    background: var(--sb-accent-500); color: #fff; border: 0; padding: 10px 18px;
+    border-radius: 999px; font-family: var(--font-ui); font-size: 13px; font-weight: 500;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+
+  /* footer */
+  .footer {
+    background: var(--sb-base-900); color: #fff; padding: 28px;
+    border-radius: 20px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 24px;
+    position: relative; overflow: hidden;
+  }
+  .footer h4 { font-family: var(--font-ui); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin: 0 0 10px;}
+  .footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; font-family: var(--font-ui); font-size: 13px; color: rgba(255,255,255,0.85);}
+  .footer .big { font-family: var(--font-display); font-weight: 500; font-size: 36px; line-height: 1.05; letter-spacing: -0.02em; color: var(--sb-accent-500); margin: 0;}
+  .footer .small { font-family: var(--font-ui); font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 12px;}
+  .footer .deco { position: absolute; right: -20px; bottom: -20px; width: 140px; opacity: 0.85; }
+</style></head><body>
+<div class="card">
+  <div class="nav-light">
+    <div class="brand"><img src="../assets/logo/Logo-Colored.svg" alt="Spaceberry"></div>
+    <div class="links"><a>Work</a><a>Process</a><a>Pricing</a><a>About</a></div>
+    <button class="cta">Get a quote →</button>
+  </div>
+  <div class="nav-dark">
+    <div class="brand"><img src="../assets/logo/Logo-White.svg" alt="Spaceberry"></div>
+    <div class="links"><a>Work</a><a>Process</a><a>Pricing</a><a>About</a></div>
+    <button class="cta">Get a quote →</button>
+  </div>
+
+  <div class="footer">
+    <div>
+      <p class="big">Dream it.<br>We'll deliver.</p>
+      <p class="small">© 2024 Spaceberry Studio · hello@spaceberry.studio</p>
+    </div>
+    <div><h4>Studio</h4><ul><li>Work</li><li>Process</li><li>About</li></ul></div>
+    <div><h4>Plans</h4><ul><li>Subscription</li><li>Sprint</li><li>Audit</li></ul></div>
+    <div><h4>Elsewhere</h4><ul><li>Dribbble</li><li>LinkedIn</li><li>Read.cv</li></ul></div>
+    <img class="deco" src="../assets/forms/form-15-globe.svg">
+  </div>
+</div>
+</body></html>

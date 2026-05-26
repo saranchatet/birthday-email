@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Inputs</title><link rel="stylesheet" href="_shared.css">
+<style>
+  .card { padding: 28px 24px; gap: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  label { font-family: var(--font-ui); font-size: 12px; font-weight: 500; color: var(--sb-base-400); letter-spacing: 0.02em; text-transform: uppercase;}
+  .input {
+    background: #fff; border: 1px solid var(--sb-base-200); border-radius: 12px;
+    padding: 14px 16px; font-family: var(--font-body); font-size: 15px; color: var(--sb-base-900);
+    transition: border-color 200ms cubic-bezier(0.2,0.8,0.2,1);
+  }
+  .input.placeholder { color: var(--sb-base-300); }
+  .input.focus { border-color: var(--sb-accent-500); box-shadow: 0 0 0 3px var(--sb-accent-200); }
+  .input.error { border-color: var(--sb-danger-500); }
+  .help { font-family: var(--font-ui); font-size: 11px; color: var(--sb-base-400); margin-top: 2px;}
+  .help.err { color: var(--sb-danger-500); }
+  textarea.input { min-height: 80px; resize: none; }
+  .check {
+    display: flex; align-items: center; gap: 10px;
+    font-family: var(--font-ui); font-size: 14px; color: var(--sb-base-900);
+  }
+  .box {
+    width: 20px; height: 20px; border-radius: 6px; border: 1.5px solid var(--sb-base-300);
+    display: inline-flex; align-items: center; justify-content: center;
+    background: #fff;
+  }
+  .box.on { background: var(--sb-accent-500); border-color: var(--sb-accent-500); color: #fff; }
+  .full { grid-column: 1 / -1; }
+  /* toggle */
+  .toggle {
+    width: 44px; height: 24px; background: var(--sb-accent-500); border-radius: 999px; position: relative;
+  }
+  .toggle::after {
+    content:""; position: absolute; top: 3px; left: 23px; width: 18px; height: 18px;
+    background:#fff; border-radius: 50%;
+  }
+</style></head><body>
+<div class="card">
+  <div class="field">
+    <label>Your name</label>
+    <input class="input" value="Alex Bondar"/>
+  </div>
+  <div class="field">
+    <label>Email</label>
+    <input class="input focus" value="hello@spaceberry.studio"/>
+    <span class="help">Focused — accent ring</span>
+  </div>
+  <div class="field">
+    <label>Company</label>
+    <input class="input placeholder" value="Acme.io"/>
+  </div>
+  <div class="field">
+    <label>Budget</label>
+    <input class="input error" value="abc"/>
+    <span class="help err">Please enter a number</span>
+  </div>
+  <div class="field full">
+    <label>Tell us about your project</label>
+    <textarea class="input">We're a Series-A fintech rebuilding our onboarding flow. Need help with IA + visual design over the next 8 weeks.</textarea>
+  </div>
+  <div class="check"><span class="box on">✓</span> Subscribe to the Spaceberry newsletter</div>
+  <div style="display:flex;gap:12px;align-items:center;font-family:var(--font-ui);font-size:14px">
+    <span class="toggle"></span> Notify me when proofs are ready
+  </div>
+</div>
+</body></html>

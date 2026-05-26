@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Brand Color</title><link rel="stylesheet" href="_shared.css">
+<style>
+  .card { padding: 0; width: 700px; }
+  .hero { background: var(--sb-accent-500); padding: 36px 28px; color: #fff;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+  .hero .big {
+    font-family: var(--font-display); font-weight: 500; font-size: 56px; line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .hero .meta { font-family: var(--font-ui); font-size: 12px; opacity: 0.85; }
+  .hero .meta div { line-height: 1.7; }
+  .scale { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .scale > div {
+    padding: 14px 16px; height: 88px; display: flex; flex-direction: column;
+    justify-content: space-between;
+    font-family: var(--font-ui); font-size: 11px;
+  }
+  .scale .name { font-weight: 600; }
+  .scale .hex { opacity: 0.75; font-family: ui-monospace, monospace; }
+  .s500 { background: var(--sb-accent-500); color: #fff; }
+  .s400 { background: var(--sb-accent-400); color: #fff; }
+  .s300 { background: var(--sb-accent-300); color: var(--sb-base-900); }
+  .s200 { background: var(--sb-accent-200); color: var(--sb-base-900); }
+</style>
+</head><body>
+<div class="card">
+  <div class="hero">
+    <div class="big">accent / 500</div>
+    <div class="meta">
+      <div>#FC4A22</div>
+      <div>rgb(252,74,34)</div>
+      <div>The signal color</div>
+    </div>
+  </div>
+  <div class="scale">
+    <div class="s500"><span class="name">500</span><span class="hex">#FC4A22</span></div>
+    <div class="s400"><span class="name">400</span><span class="hex">#FA4B23</span></div>
+    <div class="s300"><span class="name">300</span><span class="hex">#FEDBD3</span></div>
+    <div class="s200"><span class="name">200</span><span class="hex">#FFF4F1</span></div>
+  </div>
+</div>
+</body></html>

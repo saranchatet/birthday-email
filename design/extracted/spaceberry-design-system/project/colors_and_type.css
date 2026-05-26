@@ -1,0 +1,244 @@
+/* ============================================================
+   Spaceberry — colors_and_type.css
+   Foundational tokens for the Spaceberry visual system.
+   Source of truth: Figma "Design System & Branding" → Style guide.
+   ============================================================ */
+
+/* ----------------------------- Webfonts ---------------------------- */
+
+@font-face {
+  font-family: "PP Neue Montreal";
+  src: url("./fonts/PPNeueMontreal-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PP Neue Montreal";
+  src: url("./fonts/PPNeueMontreal-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Decorative handwriting — Biro Script Plus is licensed; we substitute
+   Caveat from Google Fonts as the closest free match (loose, rough,
+   handwritten feel). Flagged in README. */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+/* ------------------------- Color primitives ----------------------- */
+:root {
+  /* Accent — the brand orange. Used for primary fills, headlines,
+     CTA buttons, all of the brand "Forms" iconography. */
+  --sb-accent-500: #fc4a22;        /* primary brand */
+  --sb-accent-400: #fa4b23;        /* close shade */
+  --sb-accent-300: #fedbd3;        /* tinted bg / hover */
+  --sb-accent-200: #fff4f1;        /* faintest tint */
+
+  /* Base — near-black with a faint violet cast (12,3,28).            */
+  --sb-base-900: #12031c;          /* primary dark text / bg */
+  --sb-base-800: #1b0428;          /* secondary dark surface */
+  --sb-base-400: #909090;          /* secondary text */
+  --sb-base-300: #c1c1c1;          /* icons / disabled */
+  --sb-base-200: #ededed;          /* stroke / tertiary bg */
+  --sb-base-150: #e6e6e6;          /* hairline */
+  --sb-base-100: #f4f5f5;          /* secondary light bg (page bg) */
+  --sb-base-0:   #ffffff;          /* primary light bg + light text */
+
+  /* Additional accents — used sparingly. */
+  --sb-electricblue-500: #5e2bff;  /* deep purple-blue */
+  --sb-aquamarine-500:  #16cbb0;   /* teal */
+  --sb-pink-500:        #fe8bff;
+  --sb-yellow-500:      #8dbe22;   /* lime — used as tag/badge */
+
+  /* System (semantic) */
+  --sb-success-500: #66d853;
+  --sb-success-100: #f7fdf6;
+  --sb-danger-500:  #e42729;
+  --sb-warning-500: #f5a623;       /* not in source, harmonised */
+
+  /* ------------------------- Semantic roles --------------------- */
+  --color-bg:           var(--sb-base-100);   /* page bg */
+  --color-bg-elevated:  var(--sb-base-0);     /* card surface */
+  --color-bg-inverse:   var(--sb-base-900);   /* dark hero */
+  --color-bg-accent:    var(--sb-accent-500);
+
+  --color-fg:           var(--sb-base-900);   /* primary text */
+  --color-fg-muted:     var(--sb-base-400);   /* secondary text */
+  --color-fg-subtle:    var(--sb-base-300);
+  --color-fg-inverse:   var(--sb-base-0);
+  --color-fg-accent:    var(--sb-accent-500);
+
+  --color-border:       var(--sb-base-200);
+  --color-border-strong:var(--sb-base-300);
+
+  --color-link:         var(--sb-accent-500);
+  --color-link-hover:   var(--sb-base-900);
+
+  /* ------------------------------ Type -------------------------- */
+  --font-display: "PP Neue Montreal", "Neue Montreal", -apple-system,
+                  BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body:    "PP Neue Montreal", "Neue Montreal", -apple-system,
+                  BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-ui:      "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+                  Roboto, sans-serif;
+  --font-decorative: "Caveat", "Biro Script Plus", "Permanent Marker",
+                  cursive;     /* substitute — see README caveat */
+
+  /* Sizes (desktop) */
+  --fs-display-xl: 92px;   /* hero — Brandbook "Dream it." style */
+  --fs-display:    72px;
+  --fs-h1:         46px;
+  --fs-h2:         36px;
+  --fs-h3:         32px;
+  --fs-h4:         24px;
+  --fs-h5:         20px;
+  --fs-body-lg:    20px;
+  --fs-body:       16px;
+  --fs-body-sm:    14px;
+  --fs-caption:    12px;
+
+  --lh-tight:   1.05;
+  --lh-snug:    1.2;
+  --lh-display: 1.1;
+  --lh-body:    1.4;
+  --lh-loose:   1.6;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-ui:     0.005em;
+
+  /* ----------------------------- Shape -------------------------- */
+  --radius-sm:  8px;
+  --radius-md:  12px;     /* default for cards */
+  --radius-lg:  20px;
+  --radius-xl:  40px;
+  --radius-2xl: 80px;
+  --radius-full: 999px;
+
+  /* Spacing */
+  --space-sm:  8px;
+  --space-md:  12px;
+  --space-lg:  16px;
+  --space-xl:  20px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+  --space-4xl: 40px;
+  --space-5xl: 80px;
+
+  /* Elevation — Spaceberry uses very subtle shadows; flat-first. */
+  --shadow-xs: 0 1px 2px rgba(18, 3, 28, 0.04);
+  --shadow-sm: 0 2px 8px rgba(18, 3, 28, 0.06);
+  --shadow-md: 0 8px 24px rgba(18, 3, 28, 0.08);
+  --shadow-lg: 0 24px 48px rgba(18, 3, 28, 0.12);
+  /* The AI-logo glassy glow */
+  --shadow-accent-glow:
+    0 24px 38px rgba(252,74,34,0.21),
+    0 10px 19px rgba(252,74,34,0.12),
+    inset 0 -28px 38px rgba(255,255,255,0.22),
+    inset 0 10px 28px rgba(255,255,255,0.24);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast:    120ms;
+  --dur-base:    200ms;
+  --dur-slow:    400ms;
+}
+
+/* ------------------------- Semantic elements ---------------------- */
+
+html { color-scheme: light; }
+
+body {
+  font-family: var(--font-body);
+  font-size:   var(--fs-body);
+  line-height: var(--lh-body);
+  color:       var(--color-fg);
+  background:  var(--color-bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "ss01", "ss02"; /* alt forms for PP Neue */
+}
+
+h1, .h1 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h1);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-fg-accent);
+  margin: 0;
+}
+
+h2, .h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+}
+
+h3, .h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-snug);
+  margin: 0;
+}
+
+h4, .h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h4);
+  line-height: 1.25;
+  margin: 0;
+}
+
+h5, .h5 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h5);
+  line-height: 1.3;
+  margin: 0;
+}
+
+p { margin: 0 0 1em; }
+
+small, .caption {
+  font-size: var(--fs-caption);
+  color: var(--color-fg-muted);
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+  transition: color var(--dur-base) var(--ease-standard);
+}
+a:hover { color: var(--color-link-hover); }
+
+code, kbd, samp, pre {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.92em;
+}
+
+/* Decorative handwritten accent — used for slogans and labels in
+   the Brandbook (e.g. "Слоган", "Minimum set per project"). */
+.script {
+  font-family: var(--font-decorative);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* The Spaceberry hero treatment — accent color, big & tight. */
+.display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-fg-accent);
+}

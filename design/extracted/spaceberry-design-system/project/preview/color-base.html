@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Base / Neutrals</title><link rel="stylesheet" href="_shared.css">
+<style>
+  .card { padding: 0; width: 700px; }
+  .scale { display: grid; grid-template-columns: repeat(7, 1fr); }
+  .scale > div {
+    padding: 14px 12px; height: 132px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    font-family: var(--font-ui); font-size: 10px; letter-spacing: 0.01em;
+  }
+  .scale .name { font-weight: 600; font-size: 12px; }
+  .scale .hex  { font-family: ui-monospace, monospace; opacity: 0.85; }
+  .scale .role { font-size: 10px; opacity: 0.65; }
+  .b900 { background:#12031C; color:#fff; }
+  .b800 { background:#1B0428; color:#fff; }
+  .b400 { background:#909090; color:#fff; }
+  .b300 { background:#C1C1C1; color:#12031C; }
+  .b200 { background:#EDEDED; color:#12031C; }
+  .b100 { background:#F4F5F5; color:#12031C; }
+  .b0   { background:#FFFFFF; color:#12031C; box-shadow: inset 0 0 0 1px var(--sb-base-200); }
+</style>
+</head><body>
+<div class="card">
+  <div class="scale">
+    <div class="b900"><span class="name">900</span><span class="role">primary text</span><span class="hex">#12031C</span></div>
+    <div class="b800"><span class="name">800</span><span class="role">dark surface</span><span class="hex">#1B0428</span></div>
+    <div class="b400"><span class="name">400</span><span class="role">muted text</span><span class="hex">#909090</span></div>
+    <div class="b300"><span class="name">300</span><span class="role">disabled</span><span class="hex">#C1C1C1</span></div>
+    <div class="b200"><span class="name">200</span><span class="role">stroke</span><span class="hex">#EDEDED</span></div>
+    <div class="b100"><span class="name">100</span><span class="role">page bg</span><span class="hex">#F4F5F5</span></div>
+    <div class="b0"  ><span class="name">0</span>  <span class="role">card bg</span><span class="hex">#FFFFFF</span></div>
+  </div>
+</div>
+</body></html>

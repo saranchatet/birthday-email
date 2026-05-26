@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Spacing & Radii</title><link rel="stylesheet" href="_shared.css">
+<style>
+  body { background: var(--sb-base-100); }
+  .card { padding: 24px; gap: 20px; }
+  .group-label { font-family: var(--font-ui); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sb-base-400); }
+  .scale { display: flex; align-items: flex-end; gap: 12px; }
+  .step { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .bar { background: var(--sb-accent-500); border-radius: 4px; width: 40px; }
+  .stepLabel { font-family: var(--font-ui); font-size: 11px; color: var(--sb-base-400); }
+  .stepName { font-family: var(--font-ui); font-size: 12px; font-weight: 600; color: var(--sb-base-900); }
+
+  .radii { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .swatch {
+    background: #fff; aspect-ratio: 1 / 1;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 4px;
+  }
+  .swatch .lab { font-family: var(--font-ui); font-size: 11px; color: var(--sb-base-400); margin-top: 4px; }
+  .swatch .v   { font-family: var(--font-ui); font-size: 13px; font-weight: 600; }
+</style></head><body>
+<div class="card">
+  <div class="group-label">Spacing scale (px)</div>
+  <div class="scale">
+    <div class="step"><div class="bar" style="height:8px"></div><div class="stepName">8</div><div class="stepLabel">sm</div></div>
+    <div class="step"><div class="bar" style="height:12px"></div><div class="stepName">12</div><div class="stepLabel">md</div></div>
+    <div class="step"><div class="bar" style="height:16px"></div><div class="stepName">16</div><div class="stepLabel">lg</div></div>
+    <div class="step"><div class="bar" style="height:20px"></div><div class="stepName">20</div><div class="stepLabel">xl</div></div>
+    <div class="step"><div class="bar" style="height:24px"></div><div class="stepName">24</div><div class="stepLabel">2xl</div></div>
+    <div class="step"><div class="bar" style="height:32px"></div><div class="stepName">32</div><div class="stepLabel">3xl</div></div>
+    <div class="step"><div class="bar" style="height:40px"></div><div class="stepName">40</div><div class="stepLabel">4xl</div></div>
+    <div class="step"><div class="bar" style="height:80px"></div><div class="stepName">80</div><div class="stepLabel">5xl</div></div>
+  </div>
+
+  <div class="group-label">Radius scale</div>
+  <div class="radii">
+    <div class="swatch" style="border-radius:8px"><span class="v">8</span><span class="lab">sm</span></div>
+    <div class="swatch" style="border-radius:12px"><span class="v">12</span><span class="lab">md · default</span></div>
+    <div class="swatch" style="border-radius:20px"><span class="v">20</span><span class="lab">lg</span></div>
+    <div class="swatch" style="border-radius:40px"><span class="v">40</span><span class="lab">xl</span></div>
+    <div class="swatch" style="border-radius:80px"><span class="v">80</span><span class="lab">2xl</span></div>
+    <div class="swatch" style="border-radius:999px"><span class="v">999</span><span class="lab">pill</span></div>
+  </div>
+</div>
+</body></html>

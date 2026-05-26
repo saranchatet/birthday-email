@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Logo</title><link rel="stylesheet" href="_shared.css">
+<style>
+  .card { padding: 32px 24px; gap: 24px; }
+  .logo-row { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .swatch {
+    border-radius: 8px;
+    padding: 24px 28px;
+    display: flex; align-items: center;
+    min-height: 88px;
+    flex: 1; min-width: 200px;
+  }
+  .swatch.light { background: var(--sb-base-100); border: 1px solid var(--sb-base-200); }
+  .swatch.dark  { background: var(--sb-base-900); }
+  .swatch.accent{ background: var(--sb-accent-500); }
+  .swatch img { height: 36px; display: block; }
+  .label {
+    font-family: var(--font-ui); font-size: 11px; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--sb-base-400); margin-top: 4px;
+  }
+  .swatch.dark + .label, .swatch.accent + .label { color: var(--sb-base-400); }
+  .pair { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 200px; }
+</style>
+</head><body>
+<div class="card">
+  <div class="row">
+    <div class="pair">
+      <div class="swatch light"><img src="../assets/logo/Logo-Colored.svg" alt="Spaceberry colored"></div>
+      <div class="label">Colored — on light</div>
+    </div>
+    <div class="pair">
+      <div class="swatch light"><img src="../assets/logo/Logo-Black.svg" alt="Spaceberry black"></div>
+      <div class="label">Black — on light</div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="pair">
+      <div class="swatch dark"><img src="../assets/logo/Logo-White.svg" alt="Spaceberry white"></div>
+      <div class="label">White — on dark</div>
+    </div>
+    <div class="pair">
+      <div class="swatch accent"><img src="../assets/logo/Logo-White.svg" alt="Spaceberry on accent"></div>
+      <div class="label">White — on accent</div>
+    </div>
+  </div>
+</div>
+</body></html>

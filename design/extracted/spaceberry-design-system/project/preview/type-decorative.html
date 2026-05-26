@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Decorative type</title><link rel="stylesheet" href="_shared.css">
+<style>
+  .card { padding: 28px 24px; gap: 24px; }
+  .stage { background: var(--sb-base-100); border-radius: 12px; padding: 32px; position: relative; min-height: 140px; }
+  .display { font-family: var(--font-display); font-weight: 500; font-size: 64px; line-height: 1; letter-spacing: -0.02em; color: var(--sb-accent-500); margin: 0; }
+  .annot { font-family: var(--font-decorative); color: var(--sb-accent-500); font-size: 26px; font-weight: 600;
+           position: absolute; transform: rotate(-6deg); }
+  .a1 { top: 18px; right: 32px; }
+  .arrow { display: inline-block; transform: translate(2px,-6px) rotate(20deg); font-size: 22px; }
+  .note { font-family: var(--font-ui); font-size: 12px; color: var(--sb-base-400); }
+  .pair { display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; }
+  .pair > div { flex: 1; min-width: 240px; }
+  .demo-script { font-family: var(--font-decorative); font-size: 32px; color: var(--sb-accent-500); line-height: 1.1; }
+</style></head><body>
+<div class="card">
+  <div class="stage">
+    <div class="annot a1">Tagline <span class="arrow">↘</span></div>
+    <div class="display">Dream it.<br>We'll deliver.</div>
+  </div>
+  <div class="pair">
+    <div>
+      <div class="demo-script">Minimum set per&nbsp;project</div>
+      <div class="note" style="margin-top:6px">Caveat 32 · marginalia</div>
+    </div>
+    <div>
+      <div class="demo-script">We are AI-savvy ✱</div>
+      <div class="note" style="margin-top:6px">Caveat 32 · annotation</div>
+    </div>
+  </div>
+</div>
+</body></html>

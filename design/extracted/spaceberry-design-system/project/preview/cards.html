@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cards</title><link rel="stylesheet" href="_shared.css">
+<style>
+  body { background: var(--sb-base-100); }
+  .card { padding: 24px; gap: 16px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sb-card {
+    background: #fff; border-radius: 12px; padding: 24px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .sb-card.dark { background: var(--sb-base-900); color: #fff; }
+  .sb-card.accent { background: var(--sb-accent-500); color: #fff; }
+  .eyebrow { font-family: var(--font-ui); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sb-base-400); }
+  .sb-card.dark .eyebrow, .sb-card.accent .eyebrow { color: rgba(255,255,255,0.6); }
+  .h { font-family: var(--font-display); font-weight: 500; font-size: 28px; line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+  .h.accent { color: var(--sb-accent-500); }
+  .body { font-family: var(--font-body); font-size: 14px; line-height: 1.5; color: var(--sb-base-400); margin: 0; }
+  .sb-card.dark .body, .sb-card.accent .body { color: rgba(255,255,255,0.78); }
+  .meta { display: flex; justify-content: space-between; font-family: var(--font-ui); font-size: 12px; color: var(--sb-base-400); margin-top: auto; padding-top: 8px; border-top: 1px solid var(--sb-base-200); }
+  .form-deco { position: absolute; right: -12px; bottom: -12px; width: 96px; height: 96px; opacity: 0.95; }
+  .full { position: relative; overflow: hidden; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--sb-base-100); color: var(--sb-base-900);
+    border-radius: 999px; padding: 6px 12px; font-family: var(--font-ui); font-size: 12px; font-weight: 500;
+    align-self: flex-start;
+  }
+  .sb-card.dark .pill, .sb-card.accent .pill { background: rgba(255,255,255,0.12); color: #fff;}
+</style></head><body>
+<div class="card">
+  <div class="row">
+    <div class="sb-card full">
+      <span class="pill">Case study</span>
+      <h3 class="h accent">Cleaner KYC, fewer drop-offs.</h3>
+      <p class="body">Reworked onboarding for a Series-A fintech. 3 weeks. 41% lift in completed verifications.</p>
+      <div class="meta"><span>Fintech · 2024</span><span>→</span></div>
+      <img class="form-deco" src="../assets/forms/form-06-orbit-spark.svg" alt="">
+    </div>
+    <div class="sb-card dark full">
+      <span class="pill">Subscription</span>
+      <h3 class="h" style="color:#fff">One flat rate. <br>Pause any time.</h3>
+      <p class="body">From $4,800 / month. Async by default, calls when they help.</p>
+      <div class="meta" style="border-top-color:rgba(255,255,255,0.14);color:rgba(255,255,255,0.6)"><span>4 active slots</span><span>→</span></div>
+      <img class="form-deco" src="../assets/forms/form-10-orbit.svg" alt="" style="opacity:0.9">
+    </div>
+  </div>
+  <div class="row">
+    <div class="sb-card accent full" style="padding:28px;">
+      <h3 class="h" style="color:#fff;font-size:32px">"They get<br>the big picture<br>fast."</h3>
+      <div class="meta" style="border-top-color:rgba(255,255,255,0.18);color:rgba(255,255,255,0.7)"><span>— Maria K., Hyperlocal</span><span></span></div>
+    </div>
+    <div class="sb-card">
+      <span class="eyebrow">Process · 04 steps</span>
+      <h3 class="h">Brief → Discovery → Proofs → Ship.</h3>
+      <p class="body">Two-week sprints. Daily Slack. Loom walkthroughs every Friday.</p>
+      <div style="display:flex;gap:6px;margin-top:8px">
+        <div style="flex:1;height:4px;background:var(--sb-accent-500);border-radius:2px"></div>
+        <div style="flex:1;height:4px;background:var(--sb-accent-500);border-radius:2px"></div>
+        <div style="flex:1;height:4px;background:var(--sb-accent-300);border-radius:2px"></div>
+        <div style="flex:1;height:4px;background:var(--sb-base-200);border-radius:2px"></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>
